@@ -15,7 +15,7 @@ finish-args:
   - --socket=pulseaudio # Sound in/out
   - --socket=wayland
   - --socket=fallback-x11
-  - --talk-name=org.kde.StatusNotifierWatchert
+  - --talk-name=org.kde.StatusNotifierWatcher
   - --filesystem=xdg-run/pipewire-0:ro
   - --filesystem=xdg-download
   - --env=XCURSOR_PATH=/run/host/user-share/icons:/run/host/share/icons
