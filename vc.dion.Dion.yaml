@@ -30,9 +30,9 @@ modules:
       - install -Dm 644 ${FLATPAK_ID}.desktop ${FLATPAK_DEST}/share/applications/${FLATPAK_ID}.desktop
     sources:
       - type: extra-data
-        url: https://static.dion.vc/platform_desktop/prod/releases/6.0.0/dion_6.0.0_amd64.deb
-        sha256: b16814d27c70766828c47cd58afcf1076808e44d0d159a1dad4c2dd6489f38f7
-        size: 124075040
+        url: https://static.dion.vc/platform_desktop/prod/releases/6.0.1/dion_6.0.1_amd64.deb
+        sha256: ea15db0b30330e13bd5b526938025e89e12666d8f544a4b3824609a1b6fed411
+        size: 125302500
         filename: dion.deb
         x-checker-data:
           type: json
